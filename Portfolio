@@ -1,0 +1,143 @@
+import React from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+
+export default function Portfolio() {
+  return (
+    <div className="min-h-screen bg-gray-50 p-6">
+      <div className="max-w-5xl mx-auto space-y-10">
+
+        {/* Header */}
+        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+          <h1 className="text-4xl font-bold">Mark Arevalo</h1>
+          <p className="text-lg text-gray-600">
+            Social Media Manager for E-commerce Brands
+          </p>
+        </motion.div>
+
+        {/* About */}
+        <Card>
+          <CardContent className="p-6">
+            <h2 className="text-2xl font-semibold mb-2">About Me</h2>
+            <p className="text-gray-600">
+              I help e-commerce brands grow their online presence through engaging
+              content, short-form videos, and AI-powered automation. I specialize in
+              creating scroll-stopping content that drives engagement and sales.
+            </p>
+          </CardContent>
+        </Card>
+
+        {/* Services */}
+        <Card>
+          <CardContent className="p-6">
+            <h2 className="text-2xl font-semibold mb-4">Services</h2>
+            <ul className="grid grid-cols-2 gap-4 text-gray-700">
+              <li>Content Creation (Posts & Reels)</li>
+              <li>Caption Writing</li>
+              <li>Hashtag Research</li>
+              <li>Content Scheduling</li>
+              <li>Social Media Strategy</li>
+              <li>AI Content Automation</li>
+            </ul>
+          </CardContent>
+        </Card>
+
+        {/* Portfolio */}
+        <Card>
+          <CardContent className="p-6">
+            <h2 className="text-2xl font-semibold mb-4">Sample Work</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+              <div className="p-4 bg-white rounded-2xl shadow">
+                <h3 className="font-semibold">Product Highlight Post</h3>
+                <p className="text-sm text-gray-600 mt-2">
+                  Hook: "This product sold out 3x this month 🔥"
+                </p>
+                <p className="text-sm mt-2">
+                  Caption: Upgrade your daily routine with our best-selling
+                  minimalist bottle. Designed for durability and style.
+                  Limited stock available—grab yours today.
+                </p>
+              </div>
+
+              <div className="p-4 bg-white rounded-2xl shadow">
+                <h3 className="font-semibold">Carousel Post</h3>
+                <p className="text-sm text-gray-600 mt-2">
+                  Title: "5 Reasons Your Store Isn’t Converting"
+                </p>
+                <ul className="text-sm mt-2 list-disc ml-4">
+                  <li>Poor product images</li>
+                  <li>No clear CTA</li>
+                  <li>Slow website speed</li>
+                  <li>Weak product descriptions</li>
+                  <li>No social proof</li>
+                </ul>
+              </div>
+
+              <div className="p-4 bg-white rounded-2xl shadow">
+                <h3 className="font-semibold">Reel Idea</h3>
+                <p className="text-sm mt-2">
+                  POV: Opening a package from your brand
+                </p>
+                <p className="text-sm text-gray-600 mt-2">
+                  Hook: "POV: Your order just arrived 📦"
+                </p>
+              </div>
+
+              <div className="p-4 bg-white rounded-2xl shadow">
+                <h3 className="font-semibold">Engagement Post</h3>
+                <p className="text-sm mt-2">
+                  "Which one would you choose? 👇"
+                </p>
+                <p className="text-sm text-gray-600 mt-2">
+                  A/B product comparison to boost comments and engagement.
+                </p>
+              </div>
+
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* Strategy */}
+        <Card>
+          <CardContent className="p-6">
+            <h2 className="text-2xl font-semibold mb-2">Content Strategy</h2>
+            <p className="text-gray-600">
+              I use a proven strategy focused on 70% value content, 20% engagement,
+              and 10% promotion. My approach leverages short-form video, strong
+              hooks, and consistent posting to maximize reach and conversions.
+            </p>
+          </CardContent>
+        </Card>
+
+        {/* Tools */}
+        <Card>
+          <CardContent className="p-6">
+            <h2 className="text-2xl font-semibold mb-2">Tools I Use</h2>
+            <p className="text-gray-600">
+              Canva, ChatGPT, CapCut, n8n, Google Suite
+            </p>
+          </CardContent>
+        </Card>
+
+        {/* Contact */}
+        <Card>
+          <CardContent className="p-6 text-center">
+            <h2 className="text-2xl font-semibold mb-4">Contact Me</h2>
+            <p>Email: mrkarvl13@gmail.com</p>
+            <p>WhatsApp: +63 9776075833</p>
+            <a
+              href="https://www.onlinejobs.ph/jobseekers/info/2060732"
+              target="_blank"
+              className="text-blue-600 underline block mt-2"
+            >
+              View my OnlineJobs Profile
+            </a>
+          </CardContent>
+        </Card>
+
+      </div>
+    </div>
+  );
+}
